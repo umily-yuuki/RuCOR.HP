@@ -649,6 +649,21 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/purchase-slot.css">
+<style>
+  /* 使い方の追記（ブースター・きしむときの見直し） */
+  .usage-more{ background:var(--bg-alt); }
+  .usage-more-grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(16px,3vw,32px); }
+  .usage-more-box{ background:var(--panel); border:1px solid var(--line); padding:clamp(20px,3vw,32px); }
+  .usage-more-box h3{ font-family:var(--font-display); font-weight:500; font-size:1.1rem; letter-spacing:0.04em; margin:0 0 14px; }
+  .usage-more-box ol{ margin:0; padding-left:1.3em; line-height:1.9; }
+  .usage-more-box li{ margin-bottom:8px; }
+  .usage-more-link{ margin:clamp(24px,4vw,36px) 0 0; color:var(--ink-soft); }
+  .usage-more-link a{ color:var(--ink); }
+  .usage-more-slot{ margin-top:24px; max-width:640px; }
+  @media (max-width:720px){ .usage-more-grid{ grid-template-columns:1fr; } }
+</style>
+<script src="/assets/purchase-slot.js" defer></script>
 </head>
 <body>
 
@@ -882,7 +897,7 @@
     <article class="card">
       <div class="card-top">
         <svg class="card-bottle" viewBox="0 0 34 52"><rect x="7" y="10" width="20" height="40" rx="4" fill="none" stroke="var(--ink)" stroke-width="1.4"/><rect x="12" y="2" width="10" height="9" rx="2" fill="none" stroke="var(--ink)" stroke-width="1.4"/></svg>
-        <div><p class="card-cat">リセットする</p><h3>3回に1回、美髪ランクUP</h3></div>
+        <div><p class="card-cat">リセットする</p><h3>3日に1回、美髪ランクUP</h3></div>
       </div>
       <ul>
         <li>頭皮環境をクレンジングで整える</li>
@@ -944,6 +959,42 @@
     <div class="shelf-hint" aria-hidden="true">
       <span>SWIPE</span>
       <svg viewBox="0 0 22 10"><path d="M0,5 H18 M12,1 L18,5 L12,9" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="section usage-more" id="booster">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">HOW TO USE</p>
+      <h2 class="section-title">つるりんちょ。の使い方：<br class="title-break">ブースターと、きしむときの見直し</h2>
+    </div>
+    <div class="usage-more-grid">
+      <div class="usage-more-box">
+        <h3>ブースターを使う順番</h3>
+        <ol>
+          <li><b>状態のサインに気づく：</b>トリートメントの効きが落ちてきた、髪が重い、キシキシする。</li>
+          <li><b>3日に1回（週に1〜2回）、取り入れる：</b>ブースターは毎日使うものではなく、蓄積（ビルドアップ）をリセットする追加のケアです。</li>
+          <li><b>解消したいときは続ける：</b>ビルドアップを解消したいときは、5〜10日間を目安に続けてください。</li>
+        </ol>
+      </div>
+      <div class="usage-more-box">
+        <h3>きしむときに、まず見直す順番</h3>
+        <ol>
+          <li>使用量が足りているか</li>
+          <li>泡パック（泡をなじませて3分置く）をしているか</li>
+          <li>シャンプーだけ、トリートメントだけで使っていないか</li>
+          <li>ラインが髪質・ダメージに合っているか</li>
+        </ol>
+      </div>
+    </div>
+    <p class="usage-more-link">ラインの違いと選び方は「<a href="/tsururintyo-guide/">つるりんちょ。の選び方・使い方ガイド</a>」にまとめています。</p>
+    <div class="usage-more-slot">
+        <aside class="purchase-slot" data-purchase-slot aria-label="つるりんちょ。の購入について">
+          <span class="purchase-slot-label">購入について</span>
+          <p class="purchase-slot-text">つるりんちょ。は店頭でサロン価格にてお求めいただけます。商品購入のみのご来店も可能です。ご来店前にお電話にてご連絡ください。</p>
+          <a class="purchase-slot-link" href="/homecare#tsururintyo">取扱商品と価格を見る →</a>
+        </aside>
     </div>
   </div>
 </section>

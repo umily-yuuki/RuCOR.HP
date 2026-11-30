@@ -19,8 +19,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
-<title>つるりんちょ。シャンプー診断｜RuCOR. / umily by RuCOR.</title>
-<meta name="description" content="髪質・ダメージ・理想の仕上がりから、あなたにぴったりの「つるりんちょ。」シャンプー×トリートメントの組み合わせを診断します。">
+<title>つるりんちょ。シャンプー診断｜どれが合う？髪質とダメージで選ぶ｜RuCOR. / umily by RuCOR.</title>
+<meta name="description" content="つるりんちょ。はどれが合う？髪質・ダメージ・理想の仕上がりなど5つの質問から、あなたに合うシャンプー×トリートメントの組み合わせを診断します。各ラインの選び方の目安も紹介しています。">
 <link rel="canonical" href="https://rucorhairgroup.netlify.app/tsururintyo-shindan">
 <link rel="icon" type="image/png" href="/images/rucor-logo.png">
 <meta property="og:site_name" content="RuCOR. Group">
@@ -181,6 +181,18 @@
 
   .stack{ display:flex; flex-direction:column; gap:var(--space-6); animation:fadeIn 0.5s cubic-bezier(.22,.61,.36,1); }
   .gap-3{ gap:var(--space-3); } .gap-4{ gap:var(--space-4); }
+
+  /* 診断の説明（JavaScriptなしでも読める本文） */
+  .about{ margin-top:var(--space-8); padding-top:var(--space-8); border-top:1px solid var(--color-divider); font-size:15px; }
+  .about h2{ font-size:clamp(20px,4.2vw,24px); line-height:1.5; letter-spacing:0.02em; margin-bottom:var(--space-4); }
+  .about h3{ font-family:var(--font-heading); font-weight:600; font-size:17px; margin:var(--space-6) 0 var(--space-2); }
+  .about p{ margin:0 0 var(--space-3); }
+  .about ol, .about ul{ margin:0 0 var(--space-3); padding-left:1.4em; }
+  .about li{ margin-bottom:4px; }
+  .line-list{ list-style:none; padding:0 !important; border-top:1px solid var(--color-divider); }
+  .line-list li{ padding:var(--space-3) 0; border-bottom:1px solid var(--color-divider); margin:0; }
+  .line-list b{ font-family:var(--font-heading); color:var(--color-accent-700); font-weight:600; margin-right:0.5em; }
+  .about .note{ font-size:13px; color:var(--color-neutral-700); }
 </style>
 <script src="/assets/track.js" defer></script>
 <script type="application/ld+json">
@@ -191,7 +203,7 @@
       "@type": "WebPage",
       "@id": "https://rucorhairgroup.netlify.app/tsururintyo-shindan#webpage",
       "url": "https://rucorhairgroup.netlify.app/tsururintyo-shindan",
-      "name": "つるりんちょ。シャンプー診断｜RuCOR. / umily by RuCOR.",
+      "name": "つるりんちょ。シャンプー診断｜どれが合う？髪質とダメージで選ぶ｜RuCOR. / umily by RuCOR.",
       "isPartOf": {
         "@id": "https://rucorhairgroup.netlify.app/#website"
       },
@@ -239,6 +251,34 @@
     </div>
 
     <div id="app"></div>
+
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">つるりんちょ。はどれが合う？ この診断でわかること</h2>
+      <p>つるりんちょ。シャンプー診断は、いくつかの質問に答えるだけで、あなたに合うシャンプー×トリートメントの組み合わせがわかる診断です。</p>
+
+      <h3>この診断が聞く5つのこと</h3>
+      <ol>
+        <li>髪質（軟毛・細毛／普通毛／硬毛・太い毛）</li>
+        <li>髪のダメージレベル</li>
+        <li>アイロンやスタイリング剤の使用頻度</li>
+        <li>頭皮や地肌の悩み</li>
+        <li>理想の仕上がり</li>
+      </ol>
+
+      <h3>結果でわかること</h3>
+      <p>結果で決まるのは、シャンプーとトリートメントの組み合わせです。シャンプーはレギュラーかリペア、トリートメントはレギュラー・リペア・エアーの中から選ばれ、6通りの組み合わせのどれかが表示されます。アイロンをほぼ毎日使う方や、頭皮のべたつき・匂いが気になる方には、ブースターもあわせてご案内します。</p>
+
+      <h3>各ラインの目安</h3>
+      <ul class="line-list">
+        <li><b>REGULAR（レギュラー）</b>硬毛・太い毛・普通毛で、ダメージが低〜中の方に。</li>
+        <li><b>REPAIR（リペア）</b>軟毛・細毛・普通毛で、ダメージが中〜高の方に。ブリーチ・カラー・熱のダメージが気になる方向けです。</li>
+        <li><b>AIR（エアー）</b>トリートメントのみ。軟毛・細毛・普通毛で、ダメージが低〜中の方に。軽やかな仕上がりです。</li>
+        <li><b>BOOSTER（ブースター）</b>シャンプー。蓄積（ビルドアップ）をリセットするためのスペシャルケアです。</li>
+      </ul>
+
+      <h3>ブースターは毎日使うものではありません</h3>
+      <p>ブースターは、毎日のシャンプーの代わりではなく、3日に1回（週に1〜2回）取り入れる追加のケアです。</p>
+    </section>
 
     <div style="text-align:center;" class="footer-note">つるりんちょ。 HOME CARE SYSTEM</div>
   </div>
