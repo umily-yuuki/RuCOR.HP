@@ -1,0 +1,30 @@
+/* 購入枠（差し替え可能な部品）
+   使い方: <aside class="purchase-slot" data-purchase-slot> … </aside> を置く。
+   リンク先・ボタン文言の差し替えは assets/purchase-slot.js の設定で一括で行う。
+   色は置かれたページの文字色・線の色を引き継ぎ、アクセントだけ落ち着いた金茶にする。 */
+.purchase-slot{
+  margin:0;
+  padding:20px 22px;
+  border:1px solid rgba(51,48,43,0.18);
+  border-left:3px solid #A68F63;
+  border-radius:2px;
+  background:rgba(255,255,255,0.45);
+  font-size:14px;
+  line-height:1.85;
+  text-align:left;
+}
+.purchase-slot-label{
+  display:block;
+  font-size:11px;
+  letter-spacing:0.2em;
+  color:#7A6440;
+  margin-bottom:6px;
+}
+.purchase-slot-text{ margin:0 0 12px; }
+.purchase-slot-link{
+  display:inline-flex; align-items:center; gap:6px;
+  font-size:13.5px; letter-spacing:0.06em;
+  color:#7A6440; text-decoration:none;
+  border-bottom:1px solid #A68F63; padding-bottom:1px;
+}
+.purchase-slot-link:hover{ color:#4A3B22; border-bottom-color:#4A3B22; }
