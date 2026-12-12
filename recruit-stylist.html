@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<script>if(/[?&]utm_content=dec_rel(&|$)/.test(location.search))document.documentElement.classList.add("v-rel")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>スタイリスト募集｜umily by RuCOR.（川崎・登戸）</title>
 <meta name="robots" content="noindex">
@@ -89,6 +90,14 @@ body{word-break:auto-phrase}
 .hero-terms dt{font-size:.8rem;font-weight:700;color:var(--wood-deep)}
 .hero-terms dd{margin:0;font-size:clamp(.86rem,3.85vw,1rem);font-weight:700;letter-spacing:.01em}
 .hero .btn{width:100%}
+/* 人間関係の広告（utm_content=dec_rel）から来た人だけ、最初の画面を広告と同じ問いかけにする */
+.rel-only{display:none}
+html.v-rel .rel-only{display:block}
+html.v-rel .def-only{display:none}
+html.v-rel .hero h1{font-family:var(--sans);font-size:1rem;letter-spacing:.14em;line-height:1.5;margin:.15em 0 .55em}
+.rel-q{font-family:var(--serif);font-weight:700;font-size:clamp(1.3rem,6.2vw,2rem);line-height:1.55;letter-spacing:.03em;margin:0 0 8px}
+.rel-a{font-size:clamp(.84rem,3.7vw,.98rem);font-weight:700;line-height:1.7;color:var(--sage);margin:0 0 12px}
+.rel-a a{color:inherit;white-space:nowrap}
 .hero .btn-note{text-align:center;margin-top:.5em;line-height:1.5}
 /* 最初の画面の下: 問いかけ（もとの見出し） */
 .opening{background:var(--bg)}
@@ -397,7 +406,9 @@ body{word-break:auto-phrase}
   <div class="hero-body">
     <p class="hero-place">川崎・登戸｜umily by RuCOR.</p>
     <h1 id="hero-title">スタイリスト募集</h1>
-    <p class="hero-learn">髪質改善・縮毛矯正を、<br>認定講師のオーナーから学べる。</p>
+    <p class="rel-only rel-q">“人間関係がいい職場です”<br>その言葉、信じられますか？</p>
+    <p class="rel-only rel-a">RuCOR.は、スタッフ全員で強みも苦手も共有しています。“人間関係がいい”を、偶然に任せないサロンです。<a href="#rel-title">そのしくみを読む ↓</a></p>
+    <p class="hero-learn def-only">髪質改善・縮毛矯正を、<br>認定講師のオーナーから学べる。</p>
     <dl class="hero-terms">
       <div><dt>給与</dt><dd>基本給25〜27万円<span class="nw">（超過分は歩合40%）</span></dd></div>
       <div><dt>休日</dt><dd>完全週休2日・<span class="nw">年間休日114日</span></dd></div>
